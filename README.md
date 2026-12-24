@@ -1,8 +1,8 @@
 # Hi, I'm Hasan Erdem Ak
 
-Full-stack developer in Ankara. I build web apps, mobile apps and SaaS products, some for people and some for AI agents. I use C#/.NET and Node.js on the backend, and TypeScript with React or React Native on the front.
+Engineering manager and lead software engineer in Ankara. I build web apps, mobile apps and SaaS products, some for people and some for AI agents. I use C#/.NET and Node.js on the backend, and TypeScript with React or React Native on the front.
 
-I've also co-led a team of nine, planning the work, reviewing code and mentoring junior developers. I studied computer engineering at TOBB ETU.
+I've co-led a team of nine, planning the work, reviewing code and mentoring junior developers. I studied computer engineering at TOBB ETU.
 
 [Website](https://hasanerdemak.github.io/) · [LinkedIn](https://www.linkedin.com/in/hasan-erdem-ak/)
 
