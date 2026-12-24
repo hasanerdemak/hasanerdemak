@@ -31,7 +31,8 @@ My hackathon entry. Give it a folder of a bank's documents and the address of it
   <img src="assets/stack-light.svg" alt="Claude, C#, .NET, Node.js, Java, Spring, Python, TypeScript, React, Kotlin, PostgreSQL, SQLite, Git, Postman">
 </picture>
 
-**AI agents:** Claude Code (plugins, skills, hooks), Codex, Antigravity, MCP servers, multi-step agent pipelines, tool calling, structured output, agent testing  
+**AI agents:** Agent orchestration, context engineering, MCP servers, tool calling, guardrails, evals, voice agents  
+**AI coding tools:** Claude Code (plugins, skills, hooks), Codex, Antigravity  
 **Backend:** C#, ASP.NET Core, EF Core, Node.js, Java, Spring Boot, Python  
 **Frontend and mobile:** TypeScript, React, React Native, Kotlin  
 **Data:** SQL Server, PostgreSQL, SQLite  
